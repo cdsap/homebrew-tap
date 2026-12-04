@@ -1,11 +1,10 @@
 class ProjectGenerator < Formula
   desc "CLI generating modularized Gradle projects"
   homepage "https://github.com/cdsap/ProjectGenerator"
-  url "https://github.com/cdsap/ProjectGenerator/releases/download/v0.7.2/projectGenerator",
+  url "https://github.com/cdsap/ProjectGenerator/releases/download/v0.7.3/projectGenerator",
       using: :nounzip
-  version "0.7.2"
-  revision 1
-  sha256 "af012ccb9d77d0b7aec2c35685c79c65377e15a5e880de4c0f3c35373710b950"
+  version "0.7.3"
+  sha256 "24dc7b18ff84d96e3c6b43246931f52c5f6b6af60733e120b5287ae1b2716f80"
   license "MIT"
 
   depends_on "openjdk"
