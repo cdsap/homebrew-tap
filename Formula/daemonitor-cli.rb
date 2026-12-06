@@ -5,19 +5,19 @@ class DaemonitorCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cdsap/daemonitor/releases/download/v1.4.0/daemonitor-cli-1.4.0-macos-arm64.zip"
-      sha256 "d86399955eeb5b5cbf900b828d1c136abdc3fdbee664f87cbd561c2b847645e2"
+      url "https://github.com/cdsap/daemonitor/releases/download/v1.4.1/daemonitor-cli-1.4.1-macos-arm64.zip"
+      sha256 "0cac27a8ad517436a56bb1ef9a59ad19917dc6e7f48d45e42a5a14af2297c165"
     end
     on_intel do
-      url "https://github.com/cdsap/daemonitor/releases/download/v1.4.0/daemonitor-cli-1.4.0-macos-x64.zip"
-      sha256 "3afb17712760a19047cd839dcb925a870747ea52faa91c6dcfdcc708996e5afa"
+      url "https://github.com/cdsap/daemonitor/releases/download/v1.4.1/daemonitor-cli-1.4.1-macos-x64.zip"
+      sha256 "0d124c64f901096bca95cae3e76eee2f903d89331c12b9b7f3e0d87bfb2b7094"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/cdsap/daemonitor/releases/download/v1.4.0/daemonitor-cli-1.4.0-linux-x64.zip"
-      sha256 "5a62fd2862ab708c7b34944af0ddba090d459d5d4c9c315ec188bfbda563d381"
+      url "https://github.com/cdsap/daemonitor/releases/download/v1.4.1/daemonitor-cli-1.4.1-linux-x64.zip"
+      sha256 "3fa38b7abfd644ff212f08cdbd59f3e09eb882b49f2fbeff8637e45622f3a31b"
     end
   end
 
